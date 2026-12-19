@@ -18,17 +18,17 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 
 ## What it logs
 
-102 log types, each with its own switch, in 9 groups:
+118 log types, each with its own switch, in 9 groups:
 
 | Group | Examples |
 | --- | --- |
 | Messages | deleted, edited and purged messages, threads, pins, reactions |
-| Members | joins, leaves, nicknames, roles given and removed, bots added |
+| Members | joins, leaves, nicknames, server tag, bots added |
 | Modlogs | bans, kicks, timeouts, warnings and ban evasion, with the moderator |
 | Voice | joins, leaves, moves, streams, mutes, deafens and stages |
-| Roles | roles created, changed, moved or deleted, permissions, icons |
+| Roles | roles given and removed, created, changed, moved or deleted, permissions |
 | Channels | channels created, changed, moved or deleted, permissions, webhooks |
-| Server | name, icon and boosts |
+| Server | name, icon, boosts, apps and onboarding |
 | Actions | invites, emojis, stickers, scheduled events, soundboard, AutoMod rules |
 | Config | changes your staff make to LoggerBot's settings |
 
@@ -38,6 +38,7 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 - **Auto-moderation**: spam, blocked words, link filtering and anti-raid.
 - **Automations**: rules that run when a log is posted, such as alerting a channel or adding a note. On Pro they can also time out, kick, ban or change roles.
 - **Log Viewer**: search past logs from the dashboard.
+- **Tickets** (Pro): ticket buttons with a short form, a saved copy of every ticket, and replies from the website.
 - **Dashboard**: set up every log, channel and colour at [loggerbot.nl/dashboard](https://loggerbot.nl/dashboard?ref=github).
 - **REST API**: read your logs and server info with a per-server token ([API docs](https://loggerbot.nl/docs/api?ref=github)).
 - **20 languages**: log titles and field labels follow the language you pick.
@@ -50,18 +51,22 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 
 ## Plans
 
-|  | Free | Pro Lite | Pro |
-| --- | --- | --- | --- |
-| Price | €0 | €2.99 / month | €5.99 / month |
-| Servers | 1 | up to 10 | up to 10 |
-| Deleted text readable | 12 hours | 12 hours | 28 days |
-| Log Viewer history | 1 hour | 12 hours | 30 days |
-| Automation rules | 1 | 3 | 25 |
-| Own log format and colours | – | ✓ | ✓ |
-| A channel per log type | – | ✓ | ✓ |
-| CSV export | – | – | ✓ |
+|  | Free | Pro |
+| --- | --- | --- |
+| Price | €0 | €5.99 / month or €59 / year |
+| Servers | 1 | up to 10 |
+| Deleted text readable | 12 hours | 28 days |
+| Log Viewer history | 1 hour | 30 days |
+| Automation rules | 1 | 25 |
+| Own log format and colours | – | ✓ |
+| A channel per log type | – | ✓ |
+| CSV export | – | ✓ |
 
 Paid servers run on their own Pro bot, which also logs removed attachments, deleted polls, pins, unpins and removed reactions. Prepaid packs (3 or 6 months) and gift links are available too. See [pricing](https://loggerbot.nl/pricing?ref=github) for everything.
+
+**Loggy**: your own bot with your name and picture, where you pick what it does. From €59 a year, or €219 a year with everything on ([build your bot](https://loggerbot.nl/loggy?ref=github)).
+
+**Small server?** Vote for LoggerBot on [top.gg](https://top.gg/bot/1234627061310689321/vote) 3 times in a row, each within 5 days of the one before, and claim a free week of LoggerBot Lite.
 
 ## Help
 
