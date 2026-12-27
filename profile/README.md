@@ -34,8 +34,11 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 
 ## More than logs
 
-- **Moderation commands**: `/ban`, `/kick`, `/timeout`, `/warn`, `/purge`, `/lockdown` and more.
-- **Auto-moderation**: spam, blocked words, link filtering and anti-raid.
+- **Moderation commands**: `/ban`, `/kick`, `/timeout`, `/warn`, `/purge`, `/lockdown`, `/lookup` and more.
+- **Auto-moderation**: spam, blocked words, links, shouting, long messages, raids and hacked accounts. It can delete the message, time the member out or put them in quarantine.
+- **Back-ups**: your roles, channels, permissions and server settings are saved every day. If something gets deleted, restore it from the dashboard.
+- **Server templates**: share how your server is set up with a link, so others can add it to theirs.
+- **Anti-nuke** (Pro): stops mass deletes and bans, and puts deleted channels, roles and emojis back.
 - **Automations**: rules that run when a log is posted, such as alerting a channel or adding a note. On Pro they can also time out, kick, ban or change roles.
 - **Log Viewer**: search past logs from the dashboard.
 - **Tickets** (Pro): ticket buttons with a short form, a saved copy of every ticket, and replies from the website.
@@ -58,6 +61,9 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 | Deleted text readable | 12 hours | 28 days |
 | Log Viewer history | 1 hour | 30 days |
 | Automation rules | 1 | 25 |
+| Back-ups kept | 7 daily, 5 of your own | 30 daily, 20 of your own |
+| Go back to any moment in the last 30 days | – | ✓ |
+| Anti-nuke | – | ✓ |
 | Own log format and colours | – | ✓ |
 | A channel per log type | – | ✓ |
 | CSV export | – | ✓ |
