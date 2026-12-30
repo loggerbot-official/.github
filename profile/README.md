@@ -18,7 +18,7 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 
 ## What it logs
 
-118 log types, each with its own switch, in 9 groups:
+121 log types, each with its own switch, in 9 groups:
 
 | Group | Examples |
 | --- | --- |
@@ -72,7 +72,7 @@ Paid servers run on their own Pro bot, which also logs removed attachments, dele
 
 **Loggy**: your own bot with your name and picture, where you pick what it does. From €59 a year, or €219 a year with everything on ([build your bot](https://loggerbot.nl/loggy?ref=github)).
 
-**Small server?** Vote for LoggerBot on [top.gg](https://top.gg/bot/1234627061310689321/vote) 3 times in a row, each within 5 days of the one before, and claim a free week of LoggerBot Lite.
+**Small server?** Vote for LoggerBot on [top.gg](https://top.gg/bot/1234627061310689321/vote) 3 times in a row, each within 5 days of the one before, and your server gets a free week of Pro Lite: 12 hours of logs in the Log Viewer, 3 automations and 3 lists.
 
 ## Help
 
