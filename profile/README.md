@@ -18,7 +18,7 @@ LoggerBot keeps a record of what happens in your Discord server. When a message 
 
 ## What it logs
 
-121 log types, each with its own switch, in 9 groups:
+122 log types, each with its own switch, in 9 groups:
 
 | Group | Examples |
 | --- | --- |
